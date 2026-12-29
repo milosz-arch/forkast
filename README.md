@@ -6,7 +6,7 @@ Built as a progressive web app for a shared household: one person creates a "tab
 
 The interface ships in Polish and English. Language is a property of the table, not of the phone, so everyone who joins the same table reads the same language; it is chosen on first open and can be changed in Settings.
 
-**Live:** [forkastapp.netlify.app](https://forkastapp.netlify.app) · **Status:** in use by real households, not a demo
+**Project:** a working household application, used in my own household and tried by others.
 
 ---
 
@@ -45,7 +45,7 @@ A few decisions in here were made the hard way, and the code comments record why
 
 ## Why it exists
 
-I build my own tools. My day job is technical recruitment, where most of my workflow now runs on AI agents I wrote myself. Forkast is the same instinct pointed at a domestic problem: my household kept having the same argument at 6pm, so I built the thing that ended it.
+I build my own tools. My day job is technical recruitment, where I've built AI workflows used by a recruitment team. Forkast is the same instinct pointed at a domestic problem: my household kept having the same argument at 6pm, so I built the thing that ended it.
 
 It's also how I learned what shipping actually costs. Not the first version, which took a weekend, but the white screen at a friend's house, the API limits, the person who never copies and pastes anything and for whom an entire feature was therefore dead. Those are the parts that changed the code.
 
